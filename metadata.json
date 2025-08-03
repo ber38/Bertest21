@@ -1,0 +1,5 @@
+{
+  "name": "Ninjago Math Quest",
+  "description": "An interactive web application for 6th-grade students to practice math concepts within the exciting world of Ninjago, with dynamically generated problems by Gemini.",
+  "requestFramePermissions": []
+}
